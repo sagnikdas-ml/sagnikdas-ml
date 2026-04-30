@@ -16,7 +16,7 @@
 ---
 
 ## Quick Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sagnik-sudo&rank_icon=github&theme=gradient&include_all_commits=true&hide=contribs)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sagnikdas-ml&rank_icon=github&theme=gradient&include_all_commits=true&hide=contribs)
 
 ---
 
