@@ -23,11 +23,22 @@
 <br/>
 
 ```python
-sagnik = {
-    "builds":  "data platforms that scale → models that see",
-    "shipped": {"traceability": "+30%", "processing_time": "-25%"},
-    "now":     ["computer vision", "deep learning", "LLMs"],
-}
+class SagnikDas:
+    role       = "Data Engineer → AI/ML Engineer"
+    location   = "Nürnberg, Germany 🇩🇪"
+    education  = "M.Sc. AI & Robotics @ TU Nürnberg"
+    experience = "6+ years building scalable, cloud-native data platforms"
+
+    impact = {
+        "data_traceability": "+30%",
+        "processing_time":   "-25%",   # Cloud Big Data pipelines
+    }
+
+    focus_now  = ["Computer Vision", "Deep Learning", "Large Language Models"]
+    ask_me     = ["Data engineering", "GCP / cloud pipelines", "ML in production"]
+
+    def motto(self):
+        return "From building data pipelines to teaching machines to see."
 ```
 
 <div align="center">
