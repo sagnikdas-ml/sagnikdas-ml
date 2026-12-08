@@ -47,8 +47,7 @@ class SagnikDas:
 
 <br/><br/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=sagnikdas-ml&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
-<img height="150" src="https://streak-stats.demolab.com?user=sagnikdas-ml&theme=tokyonight&hide_border=true" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=sagnikdas-ml&theme=tokyonight&hide_border=true" alt="Streak"/>
 
 <br/><br/>
 
