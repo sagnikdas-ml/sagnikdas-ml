@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sagnik%20Das&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%E2%86%92%20AI%2FML%20Engineer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Sagnik Das"/>
 
 <a href="https://sagnikdas.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=6%2B+years+shipping+production+data+pipelines;M.Sc.+AI+%26+Robotics+%40+UTN+N%C3%BCrnberg;Teaching+machines+to+see.;Data+%C2%B7+Vision+%C2%B7+LLMs" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=6%2B+years+shipping+production+data+pipelines;M.Sc.+AI+%26+Robotics+%40+TU+N%C3%BCrnberg;Teaching+machines+to+see.;Data+%C2%B7+Vision+%C2%B7+LLMs" alt="Typing SVG"/>
 </a>
 
 <br/>
