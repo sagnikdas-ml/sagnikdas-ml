@@ -43,11 +43,28 @@ class SagnikDas:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,scala,gcp,aws,azure,postgres,kafka,fastapi,pytorch,tensorflow,sklearn,opencv&theme=dark" alt="Tech stack"/>
+**🏗️ Data & Cloud** · *6+ years in production*
+
+<img src="https://skillicons.dev/icons?i=python,scala,gcp,aws,azure,postgres,kafka,fastapi,linux,bash&theme=dark" alt="Data and cloud stack"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=sagnikdas-ml&theme=tokyonight&hide_border=true" alt="Streak"/>
+**🤖 AI/ML & Vision** · *current focus*
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI/ML stack"/>
+
+<br/><br/>
+
+<img height="165" src="https://streak-stats.demolab.com?user=sagnikdas-ml&theme=tokyonight&hide_border=true" alt="Streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagnikdas-ml&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+
+<br/><br/>
+
+### 🤝 Let's build something
+
+Into **AI/ML, computer vision, or data platforms that scale**? Let's talk.
+
+<a href="https://sagnikdas.com"><img src="https://img.shields.io/badge/Say_hello-sagnikdas.com-36BCF7?style=for-the-badge" alt="Say hello"/></a>
 
 <br/><br/>
 
