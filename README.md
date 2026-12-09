@@ -56,7 +56,7 @@ class SagnikDas:
 <br/><br/>
 
 <img height="165" src="https://streak-stats.demolab.com?user=sagnikdas-ml&theme=tokyonight&hide_border=true" alt="Streak"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagnikdas-ml&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+<img height="165" src="https://raw.githubusercontent.com/sagnikdas-ml/sagnikdas-ml/output/top-langs.svg" alt="Top languages"/>
 
 <br/><br/>
 
