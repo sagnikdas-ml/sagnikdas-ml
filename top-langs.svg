@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="170" viewBox="0 0 300 170" role="img" aria-label="Top languages">
+<style>
+  .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+  .lang { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+</style>
+<rect width="300" height="170" rx="4.5" fill="#1a1b27"/>
+<text x="25" y="35" class="title">Most Used Languages</text>
+<mask id="bar"><rect x="25" y="0" width="250" height="8" rx="5" fill="white"/></mask>
+<g transform="translate(0,55)" mask="url(#bar)"><rect x="25.00" y="0" width="219.42" height="8" fill="#3572A5"/><rect x="244.42" y="0" width="16.98" height="8" fill="#f34b7d"/><rect x="261.40" y="0" width="7.00" height="8" fill="#7aa2f7"/><rect x="268.40" y="0" width="3.33" height="8" fill="#f1e05a"/><rect x="271.73" y="0" width="1.75" height="8" fill="#555555"/><rect x="273.49" y="0" width="1.51" height="8" fill="#3178c6"/></g>
+<g transform="translate(25,95)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text x="16" y="0" class="lang">Python 87.8%</text></g><g transform="translate(165,95)"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text x="16" y="0" class="lang">C++ 6.8%</text></g><g transform="translate(25,120)"><circle cx="5" cy="-4" r="5" fill="#7aa2f7"/><text x="16" y="0" class="lang">Cython 2.8%</text></g><g transform="translate(165,120)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text x="16" y="0" class="lang">JavaScript 1.3%</text></g><g transform="translate(25,145)"><circle cx="5" cy="-4" r="5" fill="#555555"/><text x="16" y="0" class="lang">C 0.7%</text></g><g transform="translate(165,145)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="16" y="0" class="lang">TypeScript 0.6%</text></g>
+</svg>
